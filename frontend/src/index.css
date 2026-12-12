@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+
+  --font-outfit: "Outfit", sans-serif;
+  --breakpoint-md: 1000px;
+}
+
+body {
+
+  font-family: var(--font-outfit);
+  font-size: 16px;
+}
