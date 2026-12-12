@@ -38,14 +38,12 @@ For creating a task:
 }
 ```
 
-For updating a task (using your current `req.body.data` implementation):
+For updating a task (using your current `req.body` implementation):
 
 ```json
 {
-  "data": {
     "title": "Updated title",
     "description": "Updated description"
-  }
 }
 ```
 
